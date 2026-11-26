@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Official RUXIUM TECHNOLOGIES Brand Palette */
+    /* Bleu marine profond: #032B58 (212 93% 18%) */
+    --brand-navy: 212 93% 18%;
+
+    /* Bleu technologique: #0D88D0 (202 88% 43%) */
+    --brand-blue: 202 88% 43%;
+
+    /* Gris titane: #787B7C (195 2% 48%) */
+    --brand-titanium: 195 2% 48%;
+
+    /* Surfaces claires */
+    --background: 210 40% 98%;          /* #F8FAFC */
+    --foreground: 212 93% 14%;          /* Deepest navy-black for ultra-crisp typography */
+
+    --brand-surface: 0 0% 100%;         /* Pure White #FFFFFF */
+    --brand-surface-subtle: 214 32% 96%; /* #F1F5F9 subtle gray */
+    --brand-border: 214 20% 89%;        /* Refined slate/titanium border */
+    --brand-muted: 195 2% 45%;          /* Titanium gray text */
+
+    /* Semantic mappings */
+    --brand-primary: var(--brand-navy);
+    --brand-secondary: var(--brand-blue);
+    --brand-accent: var(--brand-blue);
+
+    --border: 214 20% 89%;
+    --input: 214 20% 89%;
+    --ring: var(--brand-blue);
+  }
+
+  .dark {
+    /* Premium Midnight Slate Dark Mode */
+    --background: 216 48% 7%;           /* Deep midnight obsidian */
+    --foreground: 210 40% 98%;
+
+    --brand-navy: 212 93% 28%;          /* Adjusted luminance for dark context */
+    --brand-blue: 202 88% 50%;          /* Luminous tech blue */
+    --brand-titanium: 195 5% 65%;       /* Titanium silver */
+
+    --brand-surface: 216 45% 10%;       /* Elevated dark card */
+    --brand-surface-subtle: 216 40% 14%;
+    --brand-border: 216 30% 18%;
+    --brand-muted: 195 5% 65%;
+
+    --brand-primary: 210 40% 98%;
+    --brand-secondary: var(--brand-blue);
+    --brand-accent: var(--brand-blue);
+
+    --border: 216 30% 18%;
+    --input: 216 30% 18%;
+    --ring: var(--brand-blue);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-brand-blue/20 selection:text-foreground;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sora), system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+  }
+}

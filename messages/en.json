@@ -1,0 +1,164 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "solutions": "Solutions",
+    "projects": "Projects",
+    "insights": "News & Insights",
+    "contact": "Contact",
+    "contactCta": "Contact Us"
+  },
+  "Hero": {
+    "badge": "Sustainable Technologies & Tailored Solutions",
+    "title": "Technological Excellence Driving Your Global Growth",
+    "subtitle": "RUXIUM TECHNOLOGIES designs and deploys innovative, resilient, and secure digital solutions engineered to meet enterprise standards and global competitiveness.",
+    "ctaPrimary": "Explore Capabilities",
+    "ctaSecondary": "Start a Project"
+  },
+  "Activities": {
+    "sectionBadge": "Core Capabilities",
+    "sectionTitle": "Our 11 Areas of Technological Expertise",
+    "sectionSubtitle": "An integrated portfolio covering the full technology lifecycle of modern enterprises, from advanced software engineering to mission-critical infrastructure.",
+    "viewDetails": "Learn more",
+    "keyCapabilities": "Key capabilities:"
+  },
+  "About": {
+    "hero": {
+      "badge": "International Technology Company",
+      "title": "We shape the technology of tomorrow.",
+      "subtitle": "RUXIUM TECHNOLOGIES is an innovative technology enterprise dedicated to designing and deploying sustainable, high-performance digital solutions tailored to the exacting requirements of modern organizations.",
+      "cta": "Discover Our Services"
+    },
+    "whoWeAre": {
+      "badge": "Who We Are",
+      "title": "A forward-looking technology enterprise focused on innovation and excellence",
+      "lead": "Founded on a resolute commitment to engineering rigor and sustainable impact, RUXIUM TECHNOLOGIES combines cutting-edge technical mastery, strategic vision, and methodological discipline.",
+      "paragraph1": "Our multidisciplinary approach covers the entire technological spectrum: from advanced software engineering and artificial intelligence to resilient cloud infrastructure, enterprise networks, and mission-critical physical and electronic security systems.",
+      "paragraph2": "Driven by an international ambition, we engineer globally competitive solutions crafted with surgical precision to address the real-world operational challenges of enterprises and institutions worldwide.",
+      "badges": {
+        "multidisciplinary": {
+          "title": "Multidisciplinary",
+          "desc": "Software, Cloud & Networks"
+        },
+        "standards": {
+          "title": "Global Standards",
+          "desc": "ISO Quality & Security"
+        },
+        "tailored": {
+          "title": "Tailor-Made",
+          "desc": "Dedicated Architectures"
+        },
+        "sustainability": {
+          "title": "Sustainability",
+          "desc": "Impact & Eco-Design"
+        }
+      }
+    },
+    "mission": {
+      "badge": "Our Mission",
+      "statement": "To engineer and deliver high-performance, innovative, and sustainable technological solutions that precisely meet organizational needs and drive digital transformation.",
+      "subtext": "Every initiative undertaken by RUXIUM addresses a core imperative of technical efficiency, frictionless integration, and operational ROI for our partners."
+    },
+    "vision": {
+      "badge": "Our Vision",
+      "statement": "To become an international benchmark technology partner, actively building an intelligent, high-performance, and sustainable digital ecosystem.",
+      "subtext": "Constructing enduring bridges between breakthrough engineering and societal responsibility to elevate global technology benchmarks."
+    },
+    "values": {
+      "badge": "Our Values",
+      "title": "The core principles guiding every solution we build",
+      "subtitle": "A corporate culture grounded in engineering discipline, commitment to delivery, and continuous value generation.",
+      "items": {
+        "innovation": {
+          "title": "Innovation",
+          "desc": "Actively exploring emerging technological paradigms to architect creative, original, and enduring answers to our partners' most complex challenges."
+        },
+        "excellence": {
+          "title": "Excellence",
+          "desc": "Pursuing the highest benchmarks of software craftsmanship, architectural resilience, and delivery precision across all project phases."
+        },
+        "integrity": {
+          "title": "Integrity",
+          "desc": "Operating with uncompromising transparency, ethical governance, and intellectual honesty across all relationships and engagements."
+        },
+        "commitment": {
+          "title": "Commitment",
+          "desc": "Dedicating our expertise and focus to ensure the tangible, measurable, and timely success of our clients' strategic objectives."
+        },
+        "sustainability": {
+          "title": "Sustainability",
+          "desc": "Constructing durable, resource-efficient architectures designed for long-term viability and ecological responsibility."
+        },
+        "trust": {
+          "title": "Trust",
+          "desc": "Cultivating dependable long-term partnerships established on active listening, deliverable predictability, and absolute confidentiality."
+        }
+      }
+    },
+    "approach": {
+      "badge": "Our Approach",
+      "title": "Actionable commitments delivering reliable results",
+      "subtitle": "A proven methodology combining engineering discipline, deep understanding of business workflows, and long-term vision.",
+      "steps": {
+        "step1": {
+          "title": "Understand needs before proposing solutions",
+          "desc": "We perform in-depth analysis of your operational workflows and business challenges before offering technical recommendations."
+        },
+        "step2": {
+          "title": "Architect tailored solutions",
+          "desc": "Rejecting generic off-the-shelf templates, we craft bespoke software and infrastructure architectures calibrated to your unique goals."
+        },
+        "step3": {
+          "title": "Prioritize quality and security",
+          "desc": "Software resilience, defense-in-depth security, and compliance with international standards form the non-negotiable bedrock of our engineering."
+        },
+        "step4": {
+          "title": "Partner with clients for the long term",
+          "desc": "Our commitment extends well past initial deployment through proactive technical support, SLA-backed managed services, and continuous evolution."
+        },
+        "step5": {
+          "title": "Encourage responsible digital practices",
+          "desc": "We embed algorithmic efficiency, energy optimization, and eco-design principles directly into every architectural phase."
+        }
+      }
+    },
+    "responsibleTech": {
+      "badge": "Responsible Tech & Green IT",
+      "title": "A resolute commitment to sustainable digital systems",
+      "lead": "At RUXIUM TECHNOLOGIES, technological performance must never come at the expense of our planet's resources. We embed sustainability directly into our engineering culture.",
+      "pillars": {
+        "software": {
+          "title": "Software Eco-Design",
+          "desc": "Algorithmic refinement, reduction of unnecessary network payloads, and lean software architectures engineered for minimal carbon footprint."
+        },
+        "cloud": {
+          "title": "Infrastructure Optimization",
+          "desc": "Intelligent cloud resource right-sizing, clean container orchestration, and dynamic scaling to curb wasteful power consumption."
+        },
+        "lifecycle": {
+          "title": "Responsible Resource Management",
+          "desc": "Proactive IT maintenance and resilient system architectures designed to combat premature hardware obsolescence."
+        }
+      }
+    },
+    "ctaSection": {
+      "title": "Ready to build enduring technological solutions?",
+      "subtitle": "Explore our 11 areas of technical expertise or connect directly with our engineering team to bring your strategic projects to life.",
+      "ctaExplore": "Discover Our Services",
+      "ctaContact": "Contact RUXIUM"
+    }
+  },
+  "Footer": {
+    "tagline": "Innovative, sustainable, and tailored digital solutions.",
+    "allRightsReserved": "All rights reserved.",
+    "navigation": "Navigation",
+    "legal": "Legal Notice",
+    "privacy": "Privacy Policy"
+  },
+  "Common": {
+    "language": "Language",
+    "currentLanguage": "English",
+    "phase1Notice": "Phase 1: Technical foundation and initial architecture successfully initialized."
+  }
+}

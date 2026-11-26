@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 100, "column": 0}, "map": {"version":3,"sources":["file:///Users/rubi/Documents/Ruxium/Ruxium%20web%20site/src/i18n/routing.ts"],"sourcesContent":["import { defineRouting } from 'next-intl/routing';\n\nexport const routing = defineRouting({\n  locales: ['fr', 'en'],\n  defaultLocale: 'fr',\n  localePrefix: 'always',\n});\n"],"names":["routing","locales","defaultLocale","localePrefix"],"mappings":";;;;AAAA;;AAEO,MAAMA,UAAU,IAAA,mPAAa,EAAC;IACnCC,SAAS;QAAC;QAAM;KAAK;IACrBC,eAAe;IACfC,cAAc;AAChB"}},
+    {"offset": {"line": 118, "column": 0}, "map": {"version":3,"sources":["file:///Users/rubi/Documents/Ruxium/Ruxium%20web%20site/src/proxy.ts"],"sourcesContent":["import createMiddleware from 'next-intl/middleware';\nimport { routing } from './i18n/routing';\n\nconst intlMiddleware = createMiddleware(routing);\n\nexport const proxy = intlMiddleware;\nexport default intlMiddleware;\n\nexport const config = {\n  // Match only internationalized pathnames and exclude internal Next.js assets, APIs, and static files\n  matcher: ['/', '/(fr|en)/:path*', '/((?!api|_next|_vercel|.*\\\\..*).*)'],\n};\n"],"names":["intlMiddleware","proxy","config","matcher"],"mappings":";;;;;;;;AAAA;AACA;;;AAEA,MAAMA,iBAAiB,IAAA,iMAAgB,EAAC,iIAAO;AAExC,MAAMC,QAAQD;uCACNA;AAER,MAAME,SAAS;IACpB,qGAAqG;IACrGC,SAAS;QAAC;QAAK;QAAmB;KAAqC;AACzE"}}]
+}

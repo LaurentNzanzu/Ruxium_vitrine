@@ -1,0 +1,96 @@
+import * as React from 'react';
+import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
+import { BrandLogo } from '@/components/brand/BrandLogo';
+
+export function Footer() {
+  const t = useTranslations('Footer');
+  const tNav = useTranslations('Navigation');
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer id="contact" className="border-t border-brand-navy/20 bg-brand-navy text-white py-16 scroll-mt-24">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-4 lg:gap-12">
+          {/* Brand Column (Demonstrating Dark-surface variant) */}
+          <div className="space-y-4 md:col-span-2">
+            <Link href="/" className="inline-block" aria-label="RUXIUM TECHNOLOGIES">
+              <BrandLogo variant="dark-surface" size="md" />
+            </Link>
+            <p className="max-w-md text-sm text-white/70 leading-relaxed font-normal">
+              {t('tagline')}
+            </p>
+            <div className="pt-2 text-sm text-white/80">
+              <p className="font-semibold text-white">Contact direct :</p>
+              <a href="mailto:contact@ruxium.com" className="text-brand-blue hover:text-white transition-colors underline-offset-4 hover:underline">
+                contact@ruxium.com
+              </a>
+            </div>
+          </div>
+
+          {/* Quick Navigation */}
+          <div>
+            <h3 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
+              {t('navigation')}
+            </h3>
+            <ul className="space-y-2.5 text-sm text-white/70">
+              <li>
+                <Link href="/about" className="hover:text-white transition-colors">
+                  {tNav('about')}
+                </Link>
+              </li>
+              <li>
+                <Link href="/#services" className="hover:text-white transition-colors">
+                  {tNav('services')}
+                </Link>
+              </li>
+              <li>
+                <Link href="/#services" className="hover:text-white transition-colors">
+                  {tNav('solutions')}
+                </Link>
+              </li>
+              <li>
+                <Link href="/#services" className="hover:text-white transition-colors">
+                  {tNav('projects')}
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact & Governance */}
+          <div>
+            <h3 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
+              {tNav('contact')}
+            </h3>
+            <ul className="space-y-2.5 text-sm text-white/70">
+              <li>
+                <a href="mailto:contact@ruxium.com" className="hover:text-white transition-colors">
+                  {tNav('contactCta')} (contact@ruxium.com)
+                </a>
+              </li>
+              <li>
+                <span className="hover:text-white transition-colors cursor-pointer">
+                  {t('privacy')}
+                </span>
+              </li>
+              <li>
+                <span className="hover:text-white transition-colors cursor-pointer">
+                  {t('legal')}
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-14 border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4">
+          <p>
+            &copy; {currentYear} RUXIUM TECHNOLOGIES. {t('allRightsReserved')}
+          </p>
+          <p className="text-white/40">
+            Bleu marine profond #032B58 • Bleu technologique #0D88D0 • Gris titane #787B7C
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
