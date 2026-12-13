@@ -7,7 +7,12 @@
     "projects": "Réalisations",
     "insights": "Actualités & Insights",
     "contact": "Contact",
-    "contactCta": "Nous contacter"
+    "contactCta": "Nous contacter",
+    "homeAriaLabel": "RUXIUM TECHNOLOGIES - Accueil",
+    "mainNavAriaLabel": "Navigation principale",
+    "mobileMenuOpenAriaLabel": "Ouvrir le menu principal",
+    "mobileMenuCloseAriaLabel": "Fermer le menu principal",
+    "comingSoon": "Page en préparation — Bientôt disponible"
   },
   "Hero": {
     "badge": "Technologies Durables & Solutions Sur Mesure",
@@ -149,12 +154,345 @@
       "ctaContact": "Prendre contact avec RUXIUM"
     }
   },
+  "Services": {
+    "hero": {
+      "badge": "11 Pôles d'Expertise Technologique",
+      "title": "Des solutions technologiques conçues pour vos ambitions.",
+      "subtitle": "RUXIUM TECHNOLOGIES accompagne les entreprises et institutions dans la conception, le déploiement et l'optimisation de systèmes technologiques robustes, sécurisés et adaptés à leurs enjeux stratégiques.",
+      "cta": "Explorer nos expertises"
+    },
+    "intro": {
+      "badge": "Notre Offre",
+      "title": "Une approche intégrée couvrant l'ensemble du cycle technologique",
+      "paragraph1": "De l'ingénierie logicielle avancée à la sécurisation physique des infrastructures, RUXIUM TECHNOLOGIES propose une palette complète de services technologiques organisés en quatre grandes familles d'expertise complémentaires.",
+      "paragraph2": "Chaque solution est conçue sur mesure pour répondre précisément aux exigences opérationnelles, réglementaires et stratégiques de nos partenaires, dans le respect des standards internationaux les plus exigeants."
+    },
+    "expertise": {
+      "badge": "Domaines d'Intervention",
+      "title": "Nos 11 Expertises en 4 Familles",
+      "subtitle": "Une couverture technologique complète, de la conception logicielle à la sécurisation physique des sites.",
+      "familyA": {
+        "title": "Développement et Solutions Numériques",
+        "subtitle": "Conception et déploiement de plateformes logicielles performantes, de la web app au commerce en ligne."
+      },
+      "familyB": {
+        "title": "Intelligence et Infrastructures Technologiques",
+        "subtitle": "IA, cloud résilient, réseaux d'entreprise — les fondations d'une organisation agile et connectée."
+      },
+      "familyC": {
+        "title": "Gestion, Sécurité et Services Informatiques",
+        "subtitle": "ERP, CRM, cybersécurité, vidéosurveillance, contrôle d'accès et infogérance complète."
+      },
+      "familyD": {
+        "title": "Recherche et Innovation",
+        "subtitle": "Exploration des technologies de rupture et développement de prototypes innovants pour vos défis de demain."
+      },
+      "cta": "Discuter de votre projet"
+    },
+    "methodology": {
+      "badge": "Notre Méthodologie",
+      "title": "Une démarche structurée pour des résultats mesurables",
+      "subtitle": "Six étapes clés qui garantissent la qualité, la maîtrise des délais et l'alignement sur vos objectifs stratégiques.",
+      "steps": {
+        "step1": {
+          "title": "Analyse & Cadrage",
+          "desc": "Audit approfondi de vos besoins, contraintes et objectifs stratégiques avant toute proposition technique."
+        },
+        "step2": {
+          "title": "Architecture & Conception",
+          "desc": "Définition d'une architecture sur mesure, sélection des technologies et planification des livrables."
+        },
+        "step3": {
+          "title": "Développement & Intégration",
+          "desc": "Réalisation itérative avec revues régulières, intégration continue et tests automatisés à chaque étape."
+        },
+        "step4": {
+          "title": "Tests & Validation",
+          "desc": "Recette fonctionnelle, tests de performance, audit de sécurité et validation finale avant mise en production."
+        },
+        "step5": {
+          "title": "Déploiement & Formation",
+          "desc": "Mise en production sécurisée, transfert de compétences et accompagnement des équipes pour une prise en main optimale."
+        },
+        "step6": {
+          "title": "Support & Évolution",
+          "desc": "Infogérance, maintenance proactive, supervision continue et évolutions programmées selon vos besoins."
+        }
+      }
+    },
+    "whyRuxium": {
+      "badge": "Pourquoi RUXIUM ?",
+      "title": "Des engagements différenciants pour des partenariats durables",
+      "subtitle": "Six raisons concrètes de faire confiance à RUXIUM TECHNOLOGIES pour vos projets technologiques stratégiques.",
+      "reasons": {
+        "reason1": {
+          "title": "Expertise Multidisciplinaire",
+          "desc": "Une équipe pluridisciplinaire couvrant logiciel, cloud, réseaux, sécurité et matériel — un interlocuteur unique pour l'ensemble de vos besoins technologiques."
+        },
+        "reason2": {
+          "title": "Solutions 100 % Sur Mesure",
+          "desc": "Aucun modèle générique. Chaque solution est architecturée spécifiquement pour vos contraintes, vos processus et vos ambitions."
+        },
+        "reason3": {
+          "title": "Qualité & Standards Internationaux",
+          "desc": "Conception et livraison conformes aux standards et bonnes pratiques internationaux : sécurité, performance et maintenabilité."
+        },
+        "reason4": {
+          "title": "Engagement & Transparence",
+          "desc": "Suivi rigoureux, communication proactive et respect des engagements contractuels à chaque phase du projet."
+        },
+        "reason5": {
+          "title": "Approche Durable & Responsable",
+          "desc": "Éco-conception logicielle, optimisation énergétique et architectures pérennes pour un numérique à impact maîtrisé."
+        },
+        "reason6": {
+          "title": "Ambition Internationale",
+          "desc": "Une vision globale, des solutions pensées pour s'adapter aux marchés internationaux et aux exigences réglementaires multiples."
+        }
+      }
+    },
+    "cta": {
+      "title": "Votre prochain projet technologique commence ici.",
+      "subtitle": "Échangez avec notre équipe pour explorer comment RUXIUM TECHNOLOGIES peut accompagner vos ambitions et transformer vos défis technologiques en avantages compétitifs durables.",
+      "ctaPrimary": "Parler de votre projet",
+      "ctaSecondary": "Découvrir RUXIUM"
+    }
+  },
+  "Solutions": {
+    "hero": {
+      "badge": "Architectures Métier & Solutions Intégrées",
+      "title": "Nos solutions technologiques au service de votre croissance.",
+      "subtitle": "Au-delà de la technique, RUXIUM TECHNOLOGIES conçoit des ensembles applicatifs, infrastructurels et sécuritaires cohérents pour lever vos freins opérationnels et accélérer votre performance durable.",
+      "ctaPrimary": "Découvrir nos solutions",
+      "ctaSecondary": "Demander une consultation"
+    },
+    "challenges": {
+      "badge": "Enjeux des Entreprises",
+      "title": "Comprendre vos défis opérationnels avant d'architecturer",
+      "lead": "La croissance d'une organisation se heurte souvent à des outils cloisonnés, à des processus manuels coûteux ou à une exposition accrue aux risques numériques et physiques.",
+      "subtitle": "Nous structurons chaque solution autour de quatre impératifs concrets observés sur le terrain auprès des directions générales, DSI et directions métiers.",
+      "items": {
+        "fragmentation": {
+          "title": "Unifier des systèmes cloisonnés",
+          "desc": "Connecter les flux financiers, commerciaux, logistiques et RH pour supprimer les doubles saisies et fiabiliser l'information décisionnelle.",
+          "targetLabel": "Voir ERP / CRM"
+        },
+        "velocity": {
+          "title": "Accélérer l'exécution digitale",
+          "desc": "Fluidifier les parcours internes et clients grâce à des plateformes web, mobiles et e-commerce rapides, accessibles et évolutives.",
+          "targetLabel": "Voir Numérique & Commerce"
+        },
+        "resilience": {
+          "title": "Garantir la continuité d'activité",
+          "desc": "Assurer la haute disponibilité des serveurs, l'interconnexion des sites distants et la protection globale contre les pannes ou intrusions.",
+          "targetLabel": "Voir Cloud & Sécurité"
+        },
+        "differentiation": {
+          "title": "Automatiser et innover avec maîtrise",
+          "desc": "Exploiter l'intelligence artificielle et l'ingénierie sur mesure pour automatiser les tâches à faible valeur et créer un avantage durable.",
+          "targetLabel": "Voir IA & Sur-Mesure"
+        }
+      }
+    },
+    "catalog": {
+      "badge": "Portefeuille de Solutions",
+      "title": "Des réponses technologiques ciblées par domaine d'impact",
+      "subtitle": "Explorez nos sept grands pôles de solutions pensés pour s'intégrer harmonieusement dans votre environnement existant.",
+      "problemLabel": "Enjeu adressé",
+      "benefitsLabel": "Bénéfices clés",
+      "deliverablesLabel": "Composantes de la solution",
+      "discussCta": "Demander une consultation",
+      "pillars": {
+        "digitalEnterprise": {
+          "navLabel": "Numérique",
+          "badge": "01 • Transformation Digitale",
+          "title": "Solutions numériques pour entreprises",
+          "summary": "Des environnements applicatifs unifiés qui modernisent vos outils de travail, fluidifient la collaboration interne et optimisent la relation avec vos partenaires.",
+          "problem": "Outils métiers vieillissants, processus papier ou logiciels dispersés freinant la productivité des équipes sur le terrain comme au bureau.",
+          "deliverables": [
+            "Portails d'entreprise, intranets sécurisés et espaces clients B2B",
+            "Applications métier multi-supports (Web, iOS, Android, Desktop)",
+            "Passerelles d'interopérabilité et synchronisation d'API tierces",
+            "Interfaces ergonomiques conçues pour l'adoption immédiate des utilisateurs"
+          ],
+          "benefits": [
+            "Réduction des frictions opérationnelles",
+            "Information centralisée en temps réel",
+            "Évolutivité modulaire selon votre croissance"
+          ]
+        },
+        "erpCrm": {
+          "navLabel": "ERP / CRM",
+          "badge": "02 • Pilotage d'Entreprise",
+          "title": "Solutions de gestion ERP / CRM",
+          "summary": "Une colonne vertébrale de gestion centralisée reliant la prospection commerciale, la facturation, les achats, les stocks et le pilotage financier.",
+          "problem": "Manque de visibilité transversale sur la rentabilité, suivi commercial hétérogène et reporting manuel chronophage.",
+          "deliverables": [
+            "Systèmes ERP modulaires adaptés à vos règles comptables et opérationnelles",
+            "CRM sur mesure pour piloter le cycle de vente et la fidélisation",
+            "Tableaux de bord de direction et indicateurs de performance en direct",
+            "Connecteurs bidirectionnels avec vos logiciels existants"
+          ],
+          "benefits": [
+            "Décisions fondées sur des données fiables",
+            "Automatisation des cycles devis-facturation",
+            "Alignement complet des équipes ventes et gestion"
+          ]
+        },
+        "digitalCommerce": {
+          "navLabel": "Commerce Digital",
+          "badge": "03 • Croissance Commerciale",
+          "title": "Solutions de commerce digital",
+          "summary": "Des écosystèmes de vente en ligne robustes conçus pour maximiser la conversion, automatiser le traitement des commandes et soutenir l'expansion multi-marchés.",
+          "problem": "Plateformes rigides incapables d'absorber les pics d'activité, parcours d'achat complexes ou désynchronisation des stocks.",
+          "deliverables": [
+            "Boutiques B2C, portails de commande B2B et places de marché multi-vendeurs",
+            "Intégration fluide des paiements locaux, internationaux et mobiles",
+            "Synchronisation automatisée des catalogues, tarifs et expéditions",
+            "Architecture optimisée pour la rapidité d'affichage et le référencement"
+          ],
+          "benefits": [
+            "Expérience d'achat fluide sur mobile et ordinateur",
+            "Expansion simplifiée vers de nouveaux marchés",
+            "Maîtrise totale des stocks et de la marge"
+          ]
+        },
+        "aiAutomation": {
+          "navLabel": "IA & Automatisation",
+          "badge": "04 • Intelligence Opérationnelle",
+          "title": "Solutions d'intelligence artificielle et d'automatisation",
+          "summary": "L'intégration pragmatique de l'IA et de l'automatisation au cœur de vos flux pour accélérer le traitement documentaire, l'analyse et l'assistance métier.",
+          "problem": "Surcharge opérationnelle liée aux tâches répétitives, volumes documentaires croissants et exploitation sous-optimale des données internes.",
+          "deliverables": [
+            "Assistants métier et bases de connaissances intelligentes sécurisées",
+            "Automatisation de workflows administratifs, financiers et support",
+            "Modèles d'analyse prédictive pour l'anticipation des besoins et anomalies",
+            "Gouvernance stricte garantissant la confidentialité de vos données"
+          ],
+          "benefits": [
+            "Gain de temps mesurable sur les tâches récurrentes",
+            "Réactivité accrue dans le traitement des demandes",
+            "Valorisation souveraine de votre patrimoine de données"
+          ]
+        },
+        "cloudNetwork": {
+          "navLabel": "Cloud & Réseaux",
+          "badge": "05 • Socle & Connectivité",
+          "title": "Solutions Cloud, réseaux et infrastructures",
+          "summary": "Des fondations informatiques et télécoms résilientes garantissant la continuité d'activité, la vitesse d'accès et l'interconnexion sécurisée de tous vos sites.",
+          "problem": "Interruptions de service coûteuses, architectures saturées, latence entre sites distants ou coûts d'hébergement mal maîtrisés.",
+          "deliverables": [
+            "Architectures cloud hybrides, privées ou multi-cloud hautement disponibles",
+            "Réseaux d'entreprise LAN/WAN, SD-WAN, fibre et Wi-Fi haute densité",
+            "Téléphonie IP d'entreprise et liaisons inter-sites chiffrées",
+            "Dispositifs complets de sauvegarde redondée et reprise d'activité (PRA)"
+          ],
+          "benefits": [
+            "Disponibilité continue des applications critiques",
+            "Maîtrise et optimisation de la consommation cloud",
+            "Collaboration fluide entre sièges, agences et télétravail"
+          ]
+        },
+        "unifiedSecurity": {
+          "navLabel": "Sécurité Globale",
+          "badge": "06 • Protection Logique & Physique",
+          "title": "Solutions de cybersécurité, vidéosurveillance et contrôle d'accès",
+          "summary": "Une protection unifiée à 360° combinant défense numérique de vos systèmes d'information et sécurisation électronique avancée de vos bâtiments et sites sensibles.",
+          "problem": "Surface d'attaque numérique grandissante combinée à un besoin de contrôle fiable et traçable des accès physiques aux locaux.",
+          "deliverables": [
+            "Protection Zero Trust, durcissement des accès, audits et surveillance SIEM/EDR",
+            "Vidéosurveillance IP haute définition avec analyse intelligente des événements",
+            "Contrôle d'accès biométrique sans contact, badges chiffrés et suivi des présences",
+            "Supervision centralisée et plans de réponse aux incidents"
+          ],
+          "benefits": [
+            "Convergence unique entre sécurité informatique et sûreté physique",
+            "Conformité renforcée aux exigences réglementaires",
+            "Traçabilité complète et prévention proactive des risques"
+          ]
+        },
+        "bespoke": {
+          "navLabel": "Sur Mesure",
+          "badge": "07 • Ingénierie Spécifique",
+          "title": "Solutions technologiques sur mesure",
+          "summary": "Lorsque les standards du marché ne suffisent plus, nos équipes conçoivent des systèmes spécifiques alliant génie logiciel, matériel connecté, éco-conception et R&D.",
+          "problem": "Contraintes sectorielles uniques, intégration de systèmes industriels ou lancement d'un produit technologique innovant nécessitant une architecture dédiée.",
+          "deliverables": [
+            "Conception d'architectures propriétaires haute performance de bout en bout",
+            "Prototypage rapide (PoC / MVP) et validation technique de rupture",
+            "Intégration d'objets connectés (IoT), capteurs et systèmes embarqués",
+            "Éco-conception logicielle orientée sobriété énergétique (Green IT)"
+          ],
+          "benefits": [
+            "Propriété et maîtrise intégrale de votre actif technologique",
+            "Adéquation parfaite avec votre modèle économique",
+            "Avantage concurrentiel difficilement réplicable"
+          ]
+        }
+      }
+    },
+    "approach": {
+      "badge": "Approche Solution",
+      "title": "Notre approche de conception et de déploiement",
+      "subtitle": "Une exécution rigoureuse centrée sur la viabilité technique, la sécurité dès la conception et l'adoption réelle par vos équipes.",
+      "steps": {
+        "step1": {
+          "title": "Diagnostic d'impact métier",
+          "desc": "Cartographie des flux existants, identification des goulets d'étranglement et définition d'objectifs opérationnels clairs."
+        },
+        "step2": {
+          "title": "Architecture modulaire & interopérable",
+          "desc": "Choix de technologies pérennes, sans verrouillage inutile, pensées pour dialoguer avec votre système d'information."
+        },
+        "step3": {
+          "title": "Déploiement progressif sécurisé",
+          "desc": "Mise en œuvre par jalons maîtrisés avec continuité de service, tests de charge, durcissement sécuritaire et recette rigoureuse."
+        },
+        "step4": {
+          "title": "Accompagnement & gouvernance durable",
+          "desc": "Formation des utilisateurs, documentation complète, supervision proactive et évolution continue de la solution."
+        }
+      }
+    },
+    "whyRuxium": {
+      "badge": "Valeur Ajoutée RUXIUM",
+      "title": "Pourquoi choisir RUXIUM TECHNOLOGIES",
+      "subtitle": "Un partenaire d'ingénierie capable d'unifier stratégie numérique, maîtrise logicielle et fiabilité des infrastructures.",
+      "reasons": {
+        "reason1": {
+          "title": "Vision transversale unique",
+          "desc": "Logiciel, IA, cloud, réseaux, cybersécurité et sûreté physique dialoguent dans une architecture cohérente sous une même responsabilité."
+        },
+        "reason2": {
+          "title": "Ingénierie sans compromis",
+          "desc": "Code maintenable, architectures résilientes, sécurité intégrée dès la conception et respect des standards internationaux."
+        },
+        "reason3": {
+          "title": "Solutions orientées résultats",
+          "desc": "Chaque choix technologique est justifié par son utilité opérationnelle, sa fiabilité dans la durée et son retour sur investissement."
+        },
+        "reason4": {
+          "title": "Sobriété et responsabilité numérique",
+          "desc": "Optimisation des ressources serveur, éco-conception applicative et architectures conçues pour durer sans obsolescence prématurée."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Consultation Stratégique",
+      "title": "Transformez vos enjeux métiers en solutions technologiques durables.",
+      "subtitle": "Présentez-nous vos objectifs ou vos contraintes techniques. Nos architectes et ingénieurs vous accompagnent pour définir la solution la plus adaptée à votre organisation.",
+      "ctaPrimary": "Demander une consultation",
+      "ctaSecondary": "Explorer nos 11 expertises"
+    }
+  },
   "Footer": {
     "tagline": "Solutions technologiques innovantes, durables et sur mesure.",
+    "directContact": "Contact direct :",
     "allRightsReserved": "Tous droits réservés.",
     "navigation": "Navigation",
     "legal": "Mentions Légales",
-    "privacy": "Politique de Confidentialité"
+    "privacy": "Politique de Confidentialité",
+    "paletteNote": "Bleu marine profond #032B58 • Bleu technologique #0D88D0 • Gris titane #787B7C"
   },
   "Common": {
     "language": "Langue",

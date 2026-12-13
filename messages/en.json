@@ -7,7 +7,12 @@
     "projects": "Projects",
     "insights": "News & Insights",
     "contact": "Contact",
-    "contactCta": "Contact Us"
+    "contactCta": "Contact Us",
+    "homeAriaLabel": "RUXIUM TECHNOLOGIES - Home",
+    "mainNavAriaLabel": "Main Navigation",
+    "mobileMenuOpenAriaLabel": "Open main menu",
+    "mobileMenuCloseAriaLabel": "Close main menu",
+    "comingSoon": "Page in progress — Coming soon"
   },
   "Hero": {
     "badge": "Sustainable Technologies & Tailored Solutions",
@@ -149,12 +154,345 @@
       "ctaContact": "Contact RUXIUM"
     }
   },
+  "Services": {
+    "hero": {
+      "badge": "11 Areas of Technological Expertise",
+      "title": "Technological solutions engineered for your ambitions.",
+      "subtitle": "RUXIUM TECHNOLOGIES partners with enterprises and institutions to design, deploy, and optimize robust, secure, and strategically aligned technology systems.",
+      "cta": "Explore Our Expertise"
+    },
+    "intro": {
+      "badge": "Our Offer",
+      "title": "An integrated approach covering the full technology lifecycle",
+      "paragraph1": "From advanced software engineering to mission-critical physical infrastructure security, RUXIUM TECHNOLOGIES offers a comprehensive portfolio of technology services organized into four complementary families of expertise.",
+      "paragraph2": "Every solution is tailored to precisely address the operational, regulatory, and strategic requirements of our partners, in full compliance with the most demanding international standards."
+    },
+    "expertise": {
+      "badge": "Service Domains",
+      "title": "Our 11 Expertise Areas in 4 Families",
+      "subtitle": "Complete technology coverage, from software engineering to physical site security.",
+      "familyA": {
+        "title": "Development & Digital Solutions",
+        "subtitle": "Design and deployment of high-performance software platforms, from web applications to digital commerce."
+      },
+      "familyB": {
+        "title": "Intelligence & Technology Infrastructures",
+        "subtitle": "AI, resilient cloud, and enterprise networks — the foundations of an agile, connected organization."
+      },
+      "familyC": {
+        "title": "Management, Security & IT Services",
+        "subtitle": "ERP, CRM, cybersecurity, CCTV, access control, and comprehensive managed IT services."
+      },
+      "familyD": {
+        "title": "Research & Innovation",
+        "subtitle": "Exploration of breakthrough technologies and development of innovative prototypes for tomorrow's challenges."
+      },
+      "cta": "Discuss Your Project"
+    },
+    "methodology": {
+      "badge": "Our Methodology",
+      "title": "A structured approach for measurable results",
+      "subtitle": "Six key stages ensuring quality, timeline control, and alignment with your strategic objectives.",
+      "steps": {
+        "step1": {
+          "title": "Analysis & Scoping",
+          "desc": "In-depth audit of your needs, constraints, and strategic objectives before any technical proposal."
+        },
+        "step2": {
+          "title": "Architecture & Design",
+          "desc": "Definition of a bespoke architecture, technology selection, and deliverable planning."
+        },
+        "step3": {
+          "title": "Development & Integration",
+          "desc": "Iterative delivery with regular reviews, continuous integration, and automated testing at every stage."
+        },
+        "step4": {
+          "title": "Testing & Validation",
+          "desc": "Functional acceptance testing, performance benchmarking, security audit, and final validation before production."
+        },
+        "step5": {
+          "title": "Deployment & Training",
+          "desc": "Secure production release, knowledge transfer, and team onboarding for optimal adoption."
+        },
+        "step6": {
+          "title": "Support & Evolution",
+          "desc": "Managed services, proactive maintenance, continuous monitoring, and planned system evolutions."
+        }
+      }
+    },
+    "whyRuxium": {
+      "badge": "Why RUXIUM?",
+      "title": "Differentiating commitments for lasting partnerships",
+      "subtitle": "Six concrete reasons to trust RUXIUM TECHNOLOGIES with your most strategic technology initiatives.",
+      "reasons": {
+        "reason1": {
+          "title": "Multidisciplinary Expertise",
+          "desc": "A cross-disciplinary team covering software, cloud, networking, security, and hardware — a single point of contact for all your technology needs."
+        },
+        "reason2": {
+          "title": "100% Tailored Solutions",
+          "desc": "No generic templates. Every solution is architecturally designed around your constraints, processes, and ambitions."
+        },
+        "reason3": {
+          "title": "Quality & International Standards",
+          "desc": "Design and delivery in conformance with international standards and best practices: security, performance, and maintainability."
+        },
+        "reason4": {
+          "title": "Commitment & Transparency",
+          "desc": "Rigorous tracking, proactive communication, and strict adherence to contractual obligations at every project phase."
+        },
+        "reason5": {
+          "title": "Sustainable & Responsible Approach",
+          "desc": "Software eco-design, energy optimization, and durable architectures for technology with a controlled environmental impact."
+        },
+        "reason6": {
+          "title": "International Ambition",
+          "desc": "A global outlook with solutions designed to adapt to international markets and multiple regulatory frameworks."
+        }
+      }
+    },
+    "cta": {
+      "title": "Your next technology project starts here.",
+      "subtitle": "Talk to our team to explore how RUXIUM TECHNOLOGIES can support your ambitions and turn your technology challenges into lasting competitive advantages.",
+      "ctaPrimary": "Talk About Your Project",
+      "ctaSecondary": "Discover RUXIUM"
+    }
+  },
+  "Solutions": {
+    "hero": {
+      "badge": "Enterprise Architecture & Integrated Solutions",
+      "title": "Our technology solutions driving your growth.",
+      "subtitle": "Beyond technical delivery, RUXIUM TECHNOLOGIES engineers cohesive software, infrastructure, and security ecosystems designed to remove operational bottlenecks and accelerate sustainable performance.",
+      "ctaPrimary": "Explore Our Solutions",
+      "ctaSecondary": "Request a Consultation"
+    },
+    "challenges": {
+      "badge": "Business Challenges",
+      "title": "Understanding organizational needs before architecting",
+      "lead": "Organizational growth is frequently slowed down by siloed software tools, manual workflows, or growing exposure to digital and physical risks.",
+      "subtitle": "We structure every solution around four practical imperatives shared by executive leadership, CIOs, and operational teams.",
+      "items": {
+        "fragmentation": {
+          "title": "Unify Siloed Systems",
+          "desc": "Connect finance, sales, logistics, and HR workflows to eliminate duplicate data entry and establish trustworthy executive reporting.",
+          "targetLabel": "View ERP / CRM"
+        },
+        "velocity": {
+          "title": "Accelerate Digital Execution",
+          "desc": "Streamline internal and customer-facing journeys through fast, accessible, and scalable web, mobile, and commerce platforms.",
+          "targetLabel": "View Digital & Commerce"
+        },
+        "resilience": {
+          "title": "Guarantee Business Continuity",
+          "desc": "Ensure high server availability, secure multi-site connectivity, and end-to-end resilience against outages or security breaches.",
+          "targetLabel": "View Cloud & Security"
+        },
+        "differentiation": {
+          "title": "Automate & Innovate with Control",
+          "desc": "Leverage practical AI and bespoke engineering to automate low-value tasks and build a lasting competitive edge.",
+          "targetLabel": "View AI & Bespoke"
+        }
+      }
+    },
+    "catalog": {
+      "badge": "Solutions Portfolio",
+      "title": "Targeted technological solutions aligned with business impact",
+      "subtitle": "Explore our seven core solution pillars engineered to integrate cleanly into your existing operational landscape.",
+      "problemLabel": "Challenge Addressed",
+      "benefitsLabel": "Key Outcomes",
+      "deliverablesLabel": "Solution Components",
+      "discussCta": "Request a Consultation",
+      "pillars": {
+        "digitalEnterprise": {
+          "navLabel": "Digital",
+          "badge": "01 • Digital Transformation",
+          "title": "Digital Solutions for Enterprises",
+          "summary": "Unified application environments that modernize everyday workflows, streamline internal collaboration, and elevate partner and client engagement.",
+          "problem": "Aging line-of-business software, paper-heavy processes, or disconnected tools slowing down both field and office teams.",
+          "deliverables": [
+            "Enterprise portals, secure intranets, and B2B client workspaces",
+            "Cross-platform business apps (Web, iOS, Android, Desktop)",
+            "API interoperability layers and third-party system synchronization",
+            "Human-centered interfaces designed for rapid workforce adoption"
+          ],
+          "benefits": [
+            "Reduced operational friction",
+            "Real-time centralized information",
+            "Modular scalability as you grow"
+          ]
+        },
+        "erpCrm": {
+          "navLabel": "ERP / CRM",
+          "badge": "02 • Enterprise Management",
+          "title": "ERP / CRM Management Solutions",
+          "summary": "A centralized operational backbone linking sales pipelines, invoicing, procurement, inventory, and financial oversight in one unified system.",
+          "problem": "Limited cross-departmental visibility on profitability, inconsistent sales tracking, and time-consuming manual reporting.",
+          "deliverables": [
+            "Modular ERP environments tailored to your accounting and operational rules",
+            "Custom CRM workflows supporting structured sales cycles and retention",
+            "Executive dashboards and live performance indicators",
+            "Bi-directional connectors with your existing enterprise tools"
+          ],
+          "benefits": [
+            "Decisions backed by reliable data",
+            "Automated quote-to-cash cycles",
+            "Full alignment between sales and operations"
+          ]
+        },
+        "digitalCommerce": {
+          "navLabel": "Digital Commerce",
+          "badge": "03 • Commercial Growth",
+          "title": "Digital Commerce Solutions",
+          "summary": "Resilient online commerce ecosystems built to maximize conversion, automate order fulfillment, and support multi-market expansion.",
+          "problem": "Rigid storefronts unable to handle demand spikes, complex checkout journeys, or out-of-sync inventory channels.",
+          "deliverables": [
+            "B2C storefronts, B2B ordering portals, and multi-vendor marketplaces",
+            "Seamless local, international, and mobile payment integrations",
+            "Automated catalog, pricing tier, and fulfillment synchronization",
+            "Performance-tuned architectures built for speed and technical SEO"
+          ],
+          "benefits": [
+            "Frictionless checkout across mobile and desktop",
+            "Simplified expansion into new markets",
+            "Accurate inventory and margin visibility"
+          ]
+        },
+        "aiAutomation": {
+          "navLabel": "AI & Automation",
+          "badge": "04 • Operational Intelligence",
+          "title": "Artificial Intelligence & Automation Solutions",
+          "summary": "Practical integration of AI and process automation into your daily workflows to accelerate document handling, analytics, and operational assistance.",
+          "problem": "Operational overload from repetitive manual tasks, growing document volumes, and underutilized internal data assets.",
+          "deliverables": [
+            "Secure enterprise assistants and intelligent knowledge-base search",
+            "Workflow automation across administrative, finance, and support teams",
+            "Predictive analytics models for demand forecasting and anomaly detection",
+            "Strict governance ensuring enterprise data privacy and sovereignty"
+          ],
+          "benefits": [
+            "Measurable time savings on recurring tasks",
+            "Faster response times across internal requests",
+            "Secure valorization of proprietary business data"
+          ]
+        },
+        "cloudNetwork": {
+          "navLabel": "Cloud & Networks",
+          "badge": "05 • Foundation & Connectivity",
+          "title": "Cloud, Networking & Infrastructure Solutions",
+          "summary": "Resilient IT and telecommunications foundations guaranteeing service continuity, fast access, and encrypted multi-site interconnection.",
+          "problem": "Costly downtime, saturated server capacity, latency across branch offices, or uncontrolled cloud infrastructure spend.",
+          "deliverables": [
+            "High-availability hybrid, private, or multi-cloud architectures",
+            "Enterprise LAN/WAN, SD-WAN, fiber, and high-density Wi-Fi networks",
+            "Corporate IP telephony and encrypted branch-to-HQ links",
+            "Redundant backup architectures and disaster recovery plans (DRP)"
+          ],
+          "benefits": [
+            "Continuous uptime for mission-critical apps",
+            "Controlled and optimized cloud resource spend",
+            "Seamless collaboration across HQ, branches, and remote teams"
+          ]
+        },
+        "unifiedSecurity": {
+          "navLabel": "Unified Security",
+          "badge": "06 • Cyber & Physical Protection",
+          "title": "Cybersecurity, CCTV & Access Control Solutions",
+          "summary": "Unified 360-degree protection combining digital defense of your information systems with intelligent electronic security for physical facilities.",
+          "problem": "Expanding cyber attack surfaces alongside the need for reliable, auditable physical access governance across sensitive sites.",
+          "deliverables": [
+            "Zero Trust access governance, vulnerability audits, and SIEM/EDR monitoring",
+            "High-definition IP video surveillance with intelligent event analytics",
+            "Contactless biometric access control, smart badges, and attendance tracking",
+            "Centralized supervision dashboards and incident response protocols"
+          ],
+          "benefits": [
+            "Single-partner convergence of IT security and site safety",
+            "Stronger alignment with regulatory compliance frameworks",
+            "Full auditability and proactive risk prevention"
+          ]
+        },
+        "bespoke": {
+          "navLabel": "Tailored Engineering",
+          "badge": "07 • Custom Engineering",
+          "title": "Tailored Technology Solutions",
+          "summary": "When off-the-shelf platforms fall short, our engineers build dedicated systems combining custom software, connected hardware, eco-design, and applied R&D.",
+          "problem": "Unique industry constraints, specialized industrial integrations, or new technology initiatives requiring a dedicated architecture.",
+          "deliverables": [
+            "End-to-end engineering of proprietary high-performance architectures",
+            "Rapid prototyping (PoC / MVP) and breakthrough technical validation",
+            "Industrial IoT, smart sensor, and embedded system integration",
+            "Software eco-design focused on energy and compute efficiency (Green IT)"
+          ],
+          "benefits": [
+            "Full ownership and control over your technology asset",
+            "Exact alignment with your business model",
+            "Durable competitive differentiation"
+          ]
+        }
+      }
+    },
+    "approach": {
+      "badge": "Solution Approach",
+      "title": "Our Design and Deployment Approach",
+      "subtitle": "Rigorous execution grounded in technical viability, security by design, and real-world adoption by your teams.",
+      "steps": {
+        "step1": {
+          "title": "Business Impact Assessment",
+          "desc": "Mapping existing workflows, isolating bottlenecks, and establishing clear operational objectives."
+        },
+        "step2": {
+          "title": "Modular & Interoperable Architecture",
+          "desc": "Selecting durable technologies without lock-in, engineered to integrate smoothly with your existing landscape."
+        },
+        "step3": {
+          "title": "Phased & Secure Rollout",
+          "desc": "Controlled milestone delivery with service continuity, load verification, security hardening, and formal acceptance."
+        },
+        "step4": {
+          "title": "Enablement & Long-Term Governance",
+          "desc": "Team onboarding, clear documentation, proactive monitoring, and planned evolution as needs evolve."
+        }
+      }
+    },
+    "whyRuxium": {
+      "badge": "The RUXIUM Advantage",
+      "title": "Why Choose RUXIUM TECHNOLOGIES",
+      "subtitle": "An engineering partner uniting digital strategy, software craftsmanship, and infrastructure reliability.",
+      "reasons": {
+        "reason1": {
+          "title": "Single Cross-Disciplinary Vision",
+          "desc": "Software, AI, cloud, networking, cybersecurity, and physical security operate together as one coherent architecture."
+        },
+        "reason2": {
+          "title": "Uncompromising Engineering",
+          "desc": "Maintainable codebases, resilient architectures, security by design, and alignment with international standards."
+        },
+        "reason3": {
+          "title": "Outcome-Driven Delivery",
+          "desc": "Every technical choice is anchored in operational utility, long-term reliability, and measurable business value."
+        },
+        "reason4": {
+          "title": "Sustainable Digital Responsibility",
+          "desc": "Compute optimization, lean software eco-design, and resilient architectures built to avoid premature obsolescence."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Strategic Consultation",
+      "title": "Turn your business challenges into enduring technology solutions.",
+      "subtitle": "Share your objectives or technical constraints with us. Our architects and engineers will work alongside you to define the right solution for your organization.",
+      "ctaPrimary": "Request a Consultation",
+      "ctaSecondary": "Explore Our 11 Capabilities"
+    }
+  },
   "Footer": {
     "tagline": "Innovative, sustainable, and tailored digital solutions.",
+    "directContact": "Direct contact:",
     "allRightsReserved": "All rights reserved.",
     "navigation": "Navigation",
     "legal": "Legal Notice",
-    "privacy": "Privacy Policy"
+    "privacy": "Privacy Policy",
+    "paletteNote": "Deep Navy #032B58 • Tech Blue #0D88D0 • Titanium Gray #787B7C"
   },
   "Common": {
     "language": "Language",

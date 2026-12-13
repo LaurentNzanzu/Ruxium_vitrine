@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { BUSINESS_ACTIVITIES } from '@/data/activities';
-import { Button } from '@/components/ui/Button';
+import { buttonVariants } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
 import {
   Code2,
@@ -89,16 +89,18 @@ function HomeContent({ locale }: { locale: 'fr' | 'en' }) {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
-            <Link href="#services">
-              <Button size="lg" variant="primary" className="gap-2">
-                {tHero('ctaPrimary')}
-                <ArrowRight className="h-4 w-4" />
-              </Button>
+            <Link
+              href="/services"
+              className={buttonVariants({ size: 'lg', variant: 'primary', className: 'gap-2' })}
+            >
+              {tHero('ctaPrimary')}
+              <ArrowRight className="h-4 w-4" />
             </Link>
-            <a href="mailto:contact@ruxium.com">
-              <Button size="lg" variant="secondary">
-                {tHero('ctaSecondary')}
-              </Button>
+            <a
+              href="mailto:contact@ruxium.com"
+              className={buttonVariants({ size: 'lg', variant: 'secondary' })}
+            >
+              {tHero('ctaSecondary')}
             </a>
           </div>
         </div>
@@ -156,10 +158,13 @@ function HomeContent({ locale }: { locale: 'fr' | 'en' }) {
                 </div>
 
                 <div className="mt-8 pt-4 border-t border-brand-border/60">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                  <Link
+                    href={`/services#${activity.id}`}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue transition-colors"
+                  >
                     {tActivities('viewDetails')}
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-                  </span>
+                  </Link>
                 </div>
               </div>
             );

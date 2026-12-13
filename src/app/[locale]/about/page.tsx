@@ -5,7 +5,7 @@ import { useTranslations } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
-import { Button } from '@/components/ui/Button';
+import { buttonVariants } from '@/components/ui/Button';
 import { TechNetworkVisual } from '@/components/visuals/TechNetworkVisual';
 import {
   Target,
@@ -107,11 +107,12 @@ function AboutContent() {
             </p>
 
             <div className="pt-2">
-              <Link href="/#services">
-                <Button size="lg" variant="primary" className="gap-2">
-                  {t('hero.cta')}
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <Link
+                href="/services"
+                className={buttonVariants({ size: 'lg', variant: 'primary', className: 'gap-2' })}
+              >
+                {t('hero.cta')}
+                <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
@@ -385,16 +386,24 @@ function AboutContent() {
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-4 pt-6">
-              <a href="mailto:contact@ruxium.com">
-                <Button size="lg" className="bg-brand-blue text-white hover:bg-brand-blue/90 font-semibold gap-2 shadow-md">
-                  {t('ctaSection.ctaContact')}
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <a
+                href="mailto:contact@ruxium.com"
+                className={buttonVariants({
+                  size: 'lg',
+                  className: 'bg-brand-blue text-white hover:bg-brand-blue/90 font-semibold gap-2 shadow-md',
+                })}
+              >
+                {t('ctaSection.ctaContact')}
+                <ArrowRight className="h-4 w-4" />
               </a>
-              <Link href="/#services">
-                <Button size="lg" className="bg-white/10 text-white border border-white/20 hover:bg-white/20 font-semibold">
-                  {t('ctaSection.ctaExplore')}
-                </Button>
+              <Link
+                href="/services"
+                className={buttonVariants({
+                  size: 'lg',
+                  className: 'bg-white/10 text-white border border-white/20 hover:bg-white/20 font-semibold',
+                })}
+              >
+                {t('ctaSection.ctaExplore')}
               </Link>
             </div>
           </div>

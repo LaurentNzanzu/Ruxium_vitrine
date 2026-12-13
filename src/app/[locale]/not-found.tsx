@@ -1,5 +1,5 @@
 import { Link } from '@/i18n/navigation';
-import { Button } from '@/components/ui/Button';
+import { buttonVariants } from '@/components/ui/Button';
 
 export default function NotFound() {
   return (
@@ -12,10 +12,8 @@ export default function NotFound() {
         La page demandée n’existe pas ou a été déplacée. / The requested page could not be found.
       </p>
       <div className="mt-8">
-        <Link href="/">
-          <Button variant="primary">
-            Retour à l’accueil / Back to Home
-          </Button>
+        <Link href="/" className={buttonVariants({ variant: 'primary' })}>
+          Retour à l’accueil / Back to Home
         </Link>
       </div>
     </div>
