@@ -11,17 +11,17 @@ export interface ButtonStyleOptions {
 }
 
 const baseStyles =
-  'inline-flex items-center justify-center rounded-lg font-semibold tracking-wide transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue/50 disabled:pointer-events-none disabled:opacity-50';
+  'inline-flex items-center justify-center rounded-lg font-semibold tracking-wide transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue-text disabled:pointer-events-none disabled:opacity-50';
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    'bg-brand-navy text-white hover:bg-brand-blue active:bg-brand-navy shadow-xs',
+    'bg-brand-navy text-white hover:bg-brand-blue-text active:bg-brand-navy shadow-sm',
   secondary:
-    'bg-brand-surface text-brand-navy border border-brand-border hover:border-brand-blue/40 hover:bg-brand-surface-subtle shadow-xs',
+    'bg-brand-surface text-brand-navy border border-slate-300 hover:border-brand-blue hover:bg-brand-surface-subtle shadow-sm',
   outline:
-    'border border-brand-titanium/30 bg-transparent text-foreground hover:border-brand-blue hover:text-brand-blue',
+    'border border-brand-titanium/30 bg-transparent text-foreground hover:border-brand-blue hover:text-brand-blue-text',
   ghost:
-    'bg-transparent hover:bg-brand-surface-subtle text-foreground hover:text-brand-blue',
+    'bg-transparent hover:bg-brand-surface-subtle text-foreground hover:text-brand-blue-text',
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

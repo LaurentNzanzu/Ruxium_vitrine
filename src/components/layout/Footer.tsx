@@ -22,7 +22,7 @@ export function Footer() {
             </p>
             <div className="pt-2 text-sm text-white/80">
               <p className="font-semibold text-white">{t('directContact')}</p>
-              <a href="mailto:contact@ruxium.com" className="text-brand-blue hover:text-white transition-colors underline-offset-4 hover:underline">
+              <a href="mailto:contact@ruxium.com" className="text-brand-blue-on-dark hover:text-white transition-colors underline-offset-4 hover:underline">
                 contact@ruxium.com
               </a>
             </div>
@@ -30,9 +30,9 @@ export function Footer() {
 
           {/* Quick Navigation */}
           <div>
-            <h3 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
+            <h2 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
               {t('navigation')}
-            </h3>
+            </h2>
             <ul className="space-y-2.5 text-sm text-white/70">
               <li>
                 <Link href="/about" className="hover:text-white transition-colors">
@@ -49,13 +49,10 @@ export function Footer() {
                   {tNav('solutions')}
                 </Link>
               </li>
-              <li>
-                <span
-                  aria-disabled="true"
-                  title={tNav('comingSoon')}
-                  className="text-white/45 cursor-default select-none"
-                >
-                  {tNav('projects')}
+              <li className="flex items-center gap-2 text-white/70 select-none">
+                <span>{tNav('projects')}</span>
+                <span className="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[0.6875rem] font-semibold leading-none text-white/80">
+                  {tNav('soonBadge')}
                 </span>
               </li>
             </ul>
@@ -63,42 +60,36 @@ export function Footer() {
 
           {/* Contact & Governance */}
           <div>
-            <h3 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
+            <h2 className="mb-4 font-heading text-xs font-semibold uppercase tracking-wider text-white">
               {tNav('contact')}
-            </h3>
+            </h2>
             <ul className="space-y-2.5 text-sm text-white/70">
               <li>
                 <a href="mailto:contact@ruxium.com" className="hover:text-white transition-colors">
                   {tNav('contactCta')} (contact@ruxium.com)
                 </a>
               </li>
-              <li>
-                <span
-                  aria-disabled="true"
-                  title={tNav('comingSoon')}
-                  className="text-white/45 cursor-default select-none"
-                >
-                  {t('privacy')}
+              <li className="flex items-center gap-2 text-white/70 select-none">
+                <span>{t('privacy')}</span>
+                <span className="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[0.6875rem] font-semibold leading-none text-white/80">
+                  {tNav('soonBadge')}
                 </span>
               </li>
-              <li>
-                <span
-                  aria-disabled="true"
-                  title={tNav('comingSoon')}
-                  className="text-white/45 cursor-default select-none"
-                >
-                  {t('legal')}
+              <li className="flex items-center gap-2 text-white/70 select-none">
+                <span>{t('legal')}</span>
+                <span className="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[0.6875rem] font-semibold leading-none text-white/80">
+                  {tNav('soonBadge')}
                 </span>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4">
+        <div className="mt-14 border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/70 gap-4">
           <p>
             &copy; {currentYear} RUXIUM TECHNOLOGIES. {t('allRightsReserved')}
           </p>
-          <p className="text-white/40">
+          <p className="text-white/65">
             {t('paletteNote')}
           </p>
         </div>

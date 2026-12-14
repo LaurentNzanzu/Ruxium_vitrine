@@ -106,9 +106,9 @@ function getActivitiesByIds(ids: string[]) {
 // ─── Family colors (subtle accent, not garish) ───────────────────────────────
 
 const FAMILY_COLORS = {
-  A: { badge: 'bg-brand-blue/10 text-brand-blue border-brand-blue/20', bar: 'bg-brand-blue' },
+  A: { badge: 'bg-brand-blue/10 text-brand-blue-text border-brand-blue/20', bar: 'bg-brand-blue' },
   B: { badge: 'bg-brand-navy/10 text-brand-navy border-brand-navy/20', bar: 'bg-brand-navy' },
-  C: { badge: 'bg-brand-titanium/10 text-brand-titanium border-brand-titanium/20', bar: 'bg-brand-titanium' },
+  C: { badge: 'bg-brand-titanium/10 text-brand-muted border-brand-titanium/20', bar: 'bg-brand-titanium' },
   D: { badge: 'bg-brand-blue/5 text-brand-navy border-brand-blue/15', bar: 'bg-brand-blue' },
 };
 
@@ -159,19 +159,19 @@ function ServiceCard({
       </div>
 
       {/* Title */}
-      <h3 className="font-heading text-lg font-semibold text-brand-navy group-hover:text-brand-blue transition-colors leading-snug mb-3">
+      <h4 className="font-heading text-lg font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors leading-snug mb-3">
         {activity.title[locale]}
-      </h3>
+      </h4>
 
       {/* Full description */}
-      <p className="text-sm text-brand-titanium leading-relaxed font-normal mb-5 flex-1">
+      <p className="text-sm text-brand-muted leading-relaxed font-normal mb-5 flex-1">
         {activity.fullDescription[locale]}
       </p>
 
       {/* Key features */}
       <ul className="space-y-2 mb-6">
         {features.map((feature, idx) => (
-          <li key={idx} className="flex items-start gap-2 text-xs text-brand-titanium">
+          <li key={idx} className="flex items-start gap-2 text-xs text-brand-muted">
             <CheckCircle2 className="h-3.5 w-3.5 text-brand-blue shrink-0 mt-0.5" />
             <span>{feature}</span>
           </li>
@@ -181,7 +181,7 @@ function ServiceCard({
       {/* CTA */}
       <div className="mt-auto pt-4 border-t border-brand-border/60">
         <a href="mailto:contact@ruxium.com">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
             {ctaLabel}
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
           </span>
@@ -225,7 +225,7 @@ function FamilySection({
           <h3 className="font-heading text-xl sm:text-2xl font-semibold text-brand-navy leading-tight">
             {t(titleKey as Parameters<typeof t>[0])}
           </h3>
-          <p className="text-sm text-brand-titanium mt-1 font-normal">
+          <p className="text-sm text-brand-muted mt-1 font-normal">
             {t(subtitleKey as Parameters<typeof t>[0])}
           </p>
         </div>
@@ -261,7 +261,7 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           <div className="lg:col-span-7 space-y-6 text-left">
-            <div className="inline-flex items-center gap-2 rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-titanium shadow-xs">
+            <div className="inline-flex items-center gap-2 rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-muted shadow-sm">
               <span className="h-2 w-2 rounded-full bg-brand-blue" />
               {t('hero.badge')}
             </div>
@@ -270,7 +270,7 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
               {t('hero.title')}
             </h1>
 
-            <p className="max-w-2xl text-base sm:text-lg text-brand-titanium leading-relaxed font-normal">
+            <p className="max-w-2xl text-base sm:text-lg text-brand-muted leading-relaxed font-normal">
               {t('hero.subtitle')}
             </p>
 
@@ -293,9 +293,9 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
 
       {/* ── 2. GENERAL INTRO ────────────────────────────────────────────────── */}
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-brand-border bg-white p-8 sm:p-12 lg:p-16 shadow-xs">
+        <div className="rounded-3xl border border-brand-border bg-white p-8 sm:p-12 lg:p-16 shadow-sm">
           <div className="max-w-3xl space-y-4 mb-8">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
               {t('intro.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
@@ -303,7 +303,7 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-base text-brand-titanium leading-relaxed font-normal pt-2 border-t border-brand-border/60">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-base text-brand-muted leading-relaxed font-normal pt-2 border-t border-brand-border/60">
             <p>{t('intro.paragraph1')}</p>
             <p>{t('intro.paragraph2')}</p>
           </div>
@@ -314,13 +314,13 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
       <section id="expertise" className="container mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
         {/* Section header */}
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
             {t('expertise.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
             {t('expertise.title')}
           </h2>
-          <p className="text-base text-brand-titanium leading-relaxed font-normal">
+          <p className="text-base text-brand-muted leading-relaxed font-normal">
             {t('expertise.subtitle')}
           </p>
         </div>
@@ -372,13 +372,13 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
       {/* ── 4. METHODOLOGY (6 STEPS) ────────────────────────────────────────── */}
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
             {t('methodology.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
             {t('methodology.title')}
           </h2>
-          <p className="text-base text-brand-titanium leading-relaxed font-normal">
+          <p className="text-base text-brand-muted leading-relaxed font-normal">
             {t('methodology.subtitle')}
           </p>
         </div>
@@ -387,7 +387,7 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
           {METHODOLOGY_STEPS.map(({ num, key, icon: StepIcon }) => (
             <div
               key={key}
-              className="group rounded-2xl border border-brand-border bg-white p-7 transition-all duration-200 hover:border-brand-blue/40 hover:shadow-xs space-y-4"
+              className="group rounded-2xl border border-brand-border bg-white p-7 transition-all duration-200 hover:border-brand-blue/40 hover:shadow-sm space-y-4"
             >
               <div className="flex items-center gap-4">
                 <span className="font-heading text-3xl font-extrabold text-brand-blue/25 group-hover:text-brand-blue transition-colors">
@@ -397,10 +397,10 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
                   <StepIcon className="h-5 w-5" />
                 </div>
               </div>
-              <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+              <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                 {t(`methodology.steps.${key}.title` as Parameters<typeof t>[0])}
               </h3>
-              <p className="text-sm text-brand-titanium leading-relaxed font-normal">
+              <p className="text-sm text-brand-muted leading-relaxed font-normal">
                 {t(`methodology.steps.${key}.desc` as Parameters<typeof t>[0])}
               </p>
             </div>
@@ -410,20 +410,20 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
 
       {/* ── 5. WHY RUXIUM (6 REASONS) ───────────────────────────────────────── */}
       <section className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-brand-blue/15 bg-gradient-to-br from-brand-surface-subtle via-white to-brand-blue/5 p-8 sm:p-12 lg:p-16 shadow-xs space-y-12">
+        <div className="rounded-3xl border border-brand-blue/15 bg-gradient-to-br from-brand-surface-subtle via-white to-brand-blue/5 p-8 sm:p-12 lg:p-16 shadow-sm space-y-12">
           <div className="max-w-3xl mx-auto text-center space-y-4">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
               {t('whyRuxium.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
               {t('whyRuxium.title')}
             </h2>
-            <p className="text-base text-brand-titanium leading-relaxed font-normal">
+            <p className="text-base text-brand-muted leading-relaxed font-normal">
               {t('whyRuxium.subtitle')}
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {WHY_REASONS.map(({ key, icon: ReasonIcon }) => (
               <div
                 key={key}
@@ -432,10 +432,10 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-brand-navy/5 text-brand-navy group-hover:bg-brand-blue/10 group-hover:text-brand-blue transition-colors">
                   <ReasonIcon className="h-5 w-5" />
                 </div>
-                <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                   {t(`whyRuxium.reasons.${key}.title` as Parameters<typeof t>[0])}
                 </h3>
-                <p className="text-sm text-brand-titanium leading-relaxed font-normal">
+                <p className="text-sm text-brand-muted leading-relaxed font-normal">
                   {t(`whyRuxium.reasons.${key}.desc` as Parameters<typeof t>[0])}
                 </p>
               </div>
@@ -465,7 +465,7 @@ function ServicesContent({ locale }: { locale: 'fr' | 'en' }) {
                 href="mailto:contact@ruxium.com"
                 className={buttonVariants({
                   size: 'lg',
-                  className: 'bg-brand-blue text-white hover:bg-brand-blue/90 font-semibold gap-2 shadow-md',
+                  className: 'bg-brand-blue-text text-white hover:bg-brand-blue-text/90 font-semibold gap-2 shadow-md',
                 })}
               >
                 {t('cta.ctaPrimary')}
