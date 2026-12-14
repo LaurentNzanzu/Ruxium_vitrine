@@ -8,7 +8,7 @@ export interface BrandLogoProps {
    * - 'light': Default full-color transparent logo for white / light gray backgrounds.
    * - 'dark-surface': Elegant frosted light plinth to display the authentic full-color logo on dark backdrops.
    * - 'dark-contrast': Monochrome platinum-white silhouette for minimal dark surfaces without background plinth.
-   * - 'auto': Light transparent on light surfaces, subtle plinth in dark mode.
+   * - 'auto': Light full-color logo (light-mode only build).
    */
   variant?: 'light' | 'dark-surface' | 'dark-contrast' | 'auto';
   size?: 'sm' | 'md' | 'lg';
@@ -33,7 +33,7 @@ export function BrandLogo({
     return (
       <div
         className={cn(
-          'inline-flex items-center justify-center rounded-xl bg-white/95 px-2.5 py-1 shadow-xs border border-white/20 transition-all hover:bg-white',
+          'inline-flex items-center justify-center rounded-xl bg-white/95 px-2.5 py-1 shadow-sm border border-white/20 transition-all hover:bg-white',
           className
         )}
       >
@@ -66,32 +66,7 @@ export function BrandLogo({
     );
   }
 
-  if (variant === 'auto') {
-    return (
-      <div className={cn('relative inline-block', sizeStyles[size], className)}>
-        {/* Light mode: authentic full-color */}
-        <Image
-          src="/assets/brand/ruxium-logo.png"
-          alt="RUXIUM TECHNOLOGIES"
-          width={3508}
-          height={2480}
-          className="h-full w-full object-contain dark:hidden"
-          priority={priority}
-        />
-        {/* Dark mode: crisp high-contrast silhouette */}
-        <Image
-          src="/assets/brand/ruxium-logo.png"
-          alt="RUXIUM TECHNOLOGIES"
-          width={3508}
-          height={2480}
-          className="hidden h-full w-full object-contain brightness-0 invert opacity-95 dark:block"
-          priority={priority}
-        />
-      </div>
-    );
-  }
-
-  // Default 'light' variant (authentic full-color on light transparent surface)
+  // Default 'light' & 'auto' variant (authentic full-color on light transparent surface)
   return (
     <div className={cn('relative inline-block', sizeStyles[size], className)}>
       <Image

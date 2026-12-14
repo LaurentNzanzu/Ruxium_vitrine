@@ -4,7 +4,7 @@ export function TechNetworkVisual({ className = '' }: { className?: string }) {
   return (
     <div className={`relative w-full max-w-lg aspect-square flex items-center justify-center ${className}`}>
       {/* Background ambient circular gradients */}
-      <div className="absolute inset-0 bg-radial from-brand-blue/10 via-transparent to-transparent rounded-full filter blur-2xl" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle,hsl(var(--brand-blue)/0.1)_0%,transparent_70%)] rounded-full filter blur-2xl" />
 
       <svg
         viewBox="0 0 600 600"

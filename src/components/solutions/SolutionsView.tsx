@@ -127,7 +127,7 @@ export function SolutionsView() {
             transition={{ duration: 0.4, ease: 'easeOut' }}
             className="lg:col-span-7 space-y-6 text-left"
           >
-            <div className="inline-flex items-center gap-2 rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-titanium shadow-xs">
+            <div className="inline-flex items-center gap-2 rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-muted shadow-sm">
               <span className="h-2 w-2 rounded-full bg-brand-blue" />
               {t('hero.badge')}
             </div>
@@ -136,7 +136,7 @@ export function SolutionsView() {
               {t('hero.title')}
             </h1>
 
-            <p className="max-w-2xl text-base sm:text-lg text-brand-titanium leading-relaxed font-normal">
+            <p className="max-w-2xl text-base sm:text-lg text-brand-muted leading-relaxed font-normal">
               {t('hero.subtitle')}
             </p>
 
@@ -170,17 +170,17 @@ export function SolutionsView() {
 
       {/* ── 2. COMPRENDRE LES BESOINS ET ENJEUX DES ENTREPRISES ──────────────── */}
       <section id="challenges" className="container mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
-        <RevealBlock className="rounded-3xl border border-brand-border bg-white p-8 sm:p-12 lg:p-16 shadow-xs space-y-10">
+        <RevealBlock className="rounded-3xl border border-brand-border bg-white p-8 sm:p-12 lg:p-16 shadow-sm space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
             <div className="lg:col-span-7 space-y-3">
-              <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+              <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
                 {t('challenges.badge')}
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
                 {t('challenges.title')}
               </h2>
             </div>
-            <div className="lg:col-span-5 space-y-2 text-sm sm:text-base text-brand-titanium leading-relaxed">
+            <div className="lg:col-span-5 space-y-2 text-sm sm:text-base text-brand-muted leading-relaxed">
               <p className="font-medium text-brand-navy/90">{t('challenges.lead')}</p>
               <p>{t('challenges.subtitle')}</p>
             </div>
@@ -197,15 +197,15 @@ export function SolutionsView() {
                   <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-navy/5 text-brand-navy group-hover:bg-brand-blue/10 group-hover:text-brand-blue transition-colors">
                     <ChallengeIcon className="h-5 w-5" />
                   </div>
-                  <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                  <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                     {t(`challenges.items.${key}.title`)}
                   </h3>
-                  <p className="text-xs sm:text-sm text-brand-titanium leading-relaxed font-normal">
+                  <p className="text-xs sm:text-sm text-brand-muted leading-relaxed font-normal">
                     {t(`challenges.items.${key}.desc`)}
                   </p>
                 </div>
 
-                <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                   {t(`challenges.items.${key}.targetLabel`)}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
@@ -218,13 +218,13 @@ export function SolutionsView() {
       {/* ── 3–9. CATALOGUE DES 7 PÔLES DE SOLUTIONS ─────────────────────────── */}
       <section id="catalog" className="container mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24 space-y-12">
         <RevealBlock className="max-w-3xl mx-auto text-center space-y-4">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
             {t('catalog.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
             {t('catalog.title')}
           </h2>
-          <p className="text-base text-brand-titanium leading-relaxed font-normal">
+          <p className="text-base text-brand-muted leading-relaxed font-normal">
             {t('catalog.subtitle')}
           </p>
         </RevealBlock>
@@ -238,7 +238,7 @@ export function SolutionsView() {
             <a
               key={item.id}
               href={`#${item.anchor}`}
-              className="rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-navy transition-colors hover:border-brand-blue hover:text-brand-blue shadow-sm"
+              className="rounded-full border border-brand-border bg-white px-4 py-1.5 text-xs font-semibold text-brand-navy transition-colors hover:border-brand-blue hover:text-brand-blue-text shadow-sm"
             >
               {t(`catalog.pillars.${item.id}.navLabel`)}
             </a>
@@ -260,7 +260,7 @@ export function SolutionsView() {
                   <div className="space-y-6">
                     {/* Header row */}
                     <div className="flex items-start justify-between gap-4">
-                      <span className="inline-flex items-center rounded-full border border-brand-blue/20 bg-brand-blue/5 px-3 py-1 text-xs font-semibold text-brand-blue">
+                      <span className="inline-flex items-center rounded-full border border-brand-blue/20 bg-brand-blue/5 px-3 py-1 text-xs font-semibold text-brand-blue-text">
                         {t(`catalog.pillars.${solution.id}.badge`)}
                       </span>
                       <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-navy/5 text-brand-navy group-hover:bg-brand-blue/10 group-hover:text-brand-blue transition-colors">
@@ -270,10 +270,10 @@ export function SolutionsView() {
 
                     {/* Title & summary */}
                     <div className="space-y-2.5">
-                      <h3 className="font-heading text-xl sm:text-2xl font-semibold text-brand-navy group-hover:text-brand-blue transition-colors leading-snug">
+                      <h3 className="font-heading text-xl sm:text-2xl font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors leading-snug">
                         {t(`catalog.pillars.${solution.id}.title`)}
                       </h3>
-                      <p className="text-sm sm:text-base text-brand-titanium leading-relaxed font-normal">
+                      <p className="text-sm sm:text-base text-brand-muted leading-relaxed font-normal">
                         {t(`catalog.pillars.${solution.id}.summary`)}
                       </p>
                     </div>
@@ -283,19 +283,19 @@ export function SolutionsView() {
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-navy">
                         {t('catalog.problemLabel')}
                       </p>
-                      <p className="text-xs sm:text-sm text-brand-titanium leading-relaxed">
+                      <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
                         {t(`catalog.pillars.${solution.id}.problem`)}
                       </p>
                     </div>
 
                     {/* Solution Components */}
                     <div className="space-y-2.5">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-brand-titanium/90">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-brand-muted">
                         {t('catalog.deliverablesLabel')}
                       </p>
                       <ul className="space-y-2">
                         {deliverables.map((item, idx) => (
-                          <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-brand-titanium">
+                          <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-brand-muted">
                             <CheckCircle2 className="h-4 w-4 text-brand-blue shrink-0 mt-0.5" />
                             <span>{item}</span>
                           </li>
@@ -305,7 +305,7 @@ export function SolutionsView() {
 
                     {/* Key Outcomes Pills */}
                     <div className="space-y-2">
-                      <p className="text-xs font-semibold uppercase tracking-wider text-brand-titanium/90">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-brand-muted">
                         {t('catalog.benefitsLabel')}
                       </p>
                       <div className="flex flex-wrap gap-2">
@@ -325,7 +325,7 @@ export function SolutionsView() {
                   <div className="mt-8 pt-5 border-t border-brand-border/60">
                     <a
                       href="mailto:contact@ruxium.com"
-                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-navy group-hover:text-brand-blue transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors"
                     >
                       {t('catalog.discussCta')}
                       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -341,7 +341,7 @@ export function SolutionsView() {
         <RevealBlock>
           <article
             id={BESPOKE_SOLUTION.anchor}
-            className="group rounded-3xl border border-brand-navy/20 bg-gradient-to-br from-white via-brand-surface-subtle/50 to-brand-blue/5 p-8 sm:p-12 lg:p-14 shadow-xs transition-all duration-300 hover:border-brand-blue/50 hover:shadow-md scroll-mt-28"
+            className="group rounded-3xl border border-brand-navy/20 bg-gradient-to-br from-white via-brand-surface-subtle/50 to-brand-blue/5 p-8 sm:p-12 lg:p-14 shadow-sm transition-all duration-300 hover:border-brand-blue/50 hover:shadow-md scroll-mt-28"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
               <div className="lg:col-span-6 space-y-5">
@@ -358,7 +358,7 @@ export function SolutionsView() {
                   {t(`catalog.pillars.${BESPOKE_SOLUTION.id}.title`)}
                 </h3>
 
-                <p className="text-sm sm:text-base text-brand-titanium leading-relaxed font-normal">
+                <p className="text-sm sm:text-base text-brand-muted leading-relaxed font-normal">
                   {t(`catalog.pillars.${BESPOKE_SOLUTION.id}.summary`)}
                 </p>
 
@@ -366,7 +366,7 @@ export function SolutionsView() {
                   <p className="text-[11px] font-semibold uppercase tracking-wider text-brand-navy">
                     {t('catalog.problemLabel')}
                   </p>
-                  <p className="text-xs sm:text-sm text-brand-titanium leading-relaxed">
+                  <p className="text-xs sm:text-sm text-brand-muted leading-relaxed">
                     {t(`catalog.pillars.${BESPOKE_SOLUTION.id}.problem`)}
                   </p>
                 </div>
@@ -374,12 +374,12 @@ export function SolutionsView() {
 
               <div className="lg:col-span-6 space-y-6">
                 <div className="space-y-3">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-titanium/90">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-muted">
                     {t('catalog.deliverablesLabel')}
                   </p>
                   <ul className="space-y-2.5">
                     {bespokeDetails.deliverables.map((item, idx) => (
-                      <li key={idx} className="flex items-start gap-2.5 text-sm text-brand-titanium">
+                      <li key={idx} className="flex items-start gap-2.5 text-sm text-brand-muted">
                         <CheckCircle2 className="h-4 w-4 text-brand-blue shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </li>
@@ -388,7 +388,7 @@ export function SolutionsView() {
                 </div>
 
                 <div className="space-y-2.5">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-titanium/90">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-muted">
                     {t('catalog.benefitsLabel')}
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -421,13 +421,13 @@ export function SolutionsView() {
       {/* ── 10. NOTRE APPROCHE DE CONCEPTION ET DE DÉPLOIEMENT ────────────────── */}
       <section id="approach" className="container mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
         <RevealBlock className="max-w-3xl mx-auto text-center space-y-4 mb-16">
-          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+          <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
             {t('approach.badge')}
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
             {t('approach.title')}
           </h2>
-          <p className="text-base text-brand-titanium leading-relaxed font-normal">
+          <p className="text-base text-brand-muted leading-relaxed font-normal">
             {t('approach.subtitle')}
           </p>
         </RevealBlock>
@@ -435,7 +435,7 @@ export function SolutionsView() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {APPROACH_STEPS.map(({ num, key, icon: StepIcon }, idx) => (
             <RevealBlock key={key} delay={idx * 0.05}>
-              <div className="group h-full rounded-2xl border border-brand-border bg-white p-7 transition-all duration-200 hover:border-brand-blue/40 hover:shadow-xs space-y-4">
+              <div className="group h-full rounded-2xl border border-brand-border bg-white p-7 transition-all duration-200 hover:border-brand-blue/40 hover:shadow-sm space-y-4">
                 <div className="flex items-center justify-between">
                   <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-brand-navy/5 text-brand-navy group-hover:bg-brand-blue/10 group-hover:text-brand-blue transition-colors">
                     <StepIcon className="h-5 w-5" />
@@ -445,11 +445,11 @@ export function SolutionsView() {
                   </span>
                 </div>
 
-                <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                <h3 className="font-heading text-base font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                   {t(`approach.steps.${key}.title`)}
                 </h3>
 
-                <p className="text-sm text-brand-titanium leading-relaxed font-normal">
+                <p className="text-sm text-brand-muted leading-relaxed font-normal">
                   {t(`approach.steps.${key}.desc`)}
                 </p>
               </div>
@@ -460,15 +460,15 @@ export function SolutionsView() {
 
       {/* ── 11. POURQUOI CHOISIR RUXIUM TECHNOLOGIES ──────────────────────────── */}
       <section id="why-ruxium" className="container mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
-        <RevealBlock className="rounded-3xl border border-brand-blue/15 bg-gradient-to-br from-brand-surface-subtle via-white to-brand-blue/5 p-8 sm:p-12 lg:p-16 shadow-xs space-y-12">
+        <RevealBlock className="rounded-3xl border border-brand-blue/15 bg-gradient-to-br from-brand-surface-subtle via-white to-brand-blue/5 p-8 sm:p-12 lg:p-16 shadow-sm space-y-12">
           <div className="max-w-3xl mx-auto text-center space-y-4">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
+            <span className="text-xs font-semibold uppercase tracking-wider text-brand-blue-text">
               {t('whyRuxium.badge')}
             </span>
             <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-brand-navy leading-tight">
               {t('whyRuxium.title')}
             </h2>
-            <p className="text-base text-brand-titanium leading-relaxed font-normal">
+            <p className="text-base text-brand-muted leading-relaxed font-normal">
               {t('whyRuxium.subtitle')}
             </p>
           </div>
@@ -483,10 +483,10 @@ export function SolutionsView() {
                   <ReasonIcon className="h-5 w-5" />
                 </div>
                 <div className="space-y-2">
-                  <h3 className="font-heading text-base sm:text-lg font-semibold text-brand-navy group-hover:text-brand-blue transition-colors">
+                  <h3 className="font-heading text-base sm:text-lg font-semibold text-brand-navy group-hover:text-brand-blue-text transition-colors">
                     {t(`whyRuxium.reasons.${key}.title`)}
                   </h3>
-                  <p className="text-sm text-brand-titanium leading-relaxed font-normal">
+                  <p className="text-sm text-brand-muted leading-relaxed font-normal">
                     {t(`whyRuxium.reasons.${key}.desc`)}
                   </p>
                 </div>
@@ -503,7 +503,7 @@ export function SolutionsView() {
           <div className="absolute -left-20 -top-20 w-80 h-80 rounded-full border border-brand-blue/10 pointer-events-none" />
 
           <div className="relative max-w-3xl mx-auto space-y-6">
-            <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand-blue">
+            <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand-blue-on-dark">
               {t('cta.badge')}
             </span>
 
@@ -520,7 +520,7 @@ export function SolutionsView() {
                 href="mailto:contact@ruxium.com"
                 className={buttonVariants({
                   size: 'lg',
-                  className: 'bg-brand-blue text-white hover:bg-brand-blue/90 font-semibold gap-2 shadow-md',
+                  className: 'bg-brand-blue-text text-white hover:bg-brand-blue-text/90 font-semibold gap-2 shadow-md',
                 })}
               >
                 {t('cta.ctaPrimary')}

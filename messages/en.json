@@ -12,6 +12,9 @@
     "mainNavAriaLabel": "Main Navigation",
     "mobileMenuOpenAriaLabel": "Open main menu",
     "mobileMenuCloseAriaLabel": "Close main menu",
+    "mobileNavAriaLabel": "Mobile menu",
+    "skipToContent": "Skip to main content",
+    "soonBadge": "Soon",
     "comingSoon": "Page in progress — Coming soon"
   },
   "Hero": {
@@ -26,9 +29,16 @@
     "sectionTitle": "Our 11 Areas of Technological Expertise",
     "sectionSubtitle": "An integrated portfolio covering the full technology lifecycle of modern enterprises, from advanced software engineering to mission-critical infrastructure.",
     "viewDetails": "Learn more",
-    "keyCapabilities": "Key capabilities:"
+    "keyCapabilities": "Key capabilities:",
+    "customCta": {
+      "badge": "Tailored Engagement",
+      "title": "Have a specific need? Let’s talk",
+      "description": "Combining multiple capabilities or requiring a dedicated architecture? Our engineers design your solution end to end.",
+      "action": "Start a project"
+    }
   },
   "About": {
+    "missionVisionTitle": "Mission & Vision",
     "hero": {
       "badge": "International Technology Company",
       "title": "We shape the technology of tomorrow.",
@@ -496,7 +506,12 @@
   },
   "Common": {
     "language": "Language",
-    "currentLanguage": "English",
-    "phase1Notice": "Phase 1: Technical foundation and initial architecture successfully initialized."
+    "currentLanguage": "English"
+  },
+  "NotFound": {
+    "badge": "404 Error",
+    "title": "Page Not Found",
+    "description": "The requested page does not exist or has been moved.",
+    "backHome": "Back to Home"
   }
 }

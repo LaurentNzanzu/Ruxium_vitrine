@@ -12,6 +12,9 @@
     "mainNavAriaLabel": "Navigation principale",
     "mobileMenuOpenAriaLabel": "Ouvrir le menu principal",
     "mobileMenuCloseAriaLabel": "Fermer le menu principal",
+    "mobileNavAriaLabel": "Menu mobile",
+    "skipToContent": "Aller au contenu principal",
+    "soonBadge": "Bientôt",
     "comingSoon": "Page en préparation — Bientôt disponible"
   },
   "Hero": {
@@ -26,9 +29,16 @@
     "sectionTitle": "Nos 11 Pôles d'Expertise Technologique",
     "sectionSubtitle": "Une offre intégrée couvrant l'ensemble du cycle de vie technologique des entreprises, de l'ingénierie logicielle avancée aux infrastructures physiques sécurisées.",
     "viewDetails": "En savoir plus",
-    "keyCapabilities": "Capacités clés :"
+    "keyCapabilities": "Capacités clés :",
+    "customCta": {
+      "badge": "Accompagnement sur mesure",
+      "title": "Un besoin spécifique ? Parlons-en",
+      "description": "Vos enjeux combinent plusieurs expertises ou exigent une architecture dédiée ? Nos ingénieurs conçoivent votre solution de bout en bout.",
+      "action": "Démarrer un projet"
+    }
   },
   "About": {
+    "missionVisionTitle": "Mission et Vision",
     "hero": {
       "badge": "Entreprise Technologique Internationale",
       "title": "Nous façonnons la technologie de demain.",
@@ -496,7 +506,12 @@
   },
   "Common": {
     "language": "Langue",
-    "currentLanguage": "Français",
-    "phase1Notice": "Phase 1 : Socle technique et architecture initiale initialisés avec succès."
+    "currentLanguage": "Français"
+  },
+  "NotFound": {
+    "badge": "Erreur 404",
+    "title": "Page introuvable",
+    "description": "La page demandée n’existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil"
   }
 }
